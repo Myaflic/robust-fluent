@@ -1,9 +1,9 @@
 {
   "name": "vscode-robust-fluent",
+  "publisher": "myaflic",
   "displayName": "vscode-robust-fluent",
   "description": "VS Code extension to work with Fluent for Robust ToolBox Engine, the correct-by-design l10n programming language",
   "version": "1.0.0",
-  "publisher": "myaflic",
   "icon": "assets/logo.png",
   "repository": {
     "type": "git",
